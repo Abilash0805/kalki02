@@ -1,4 +1,3 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
 import { Link } from 'react-router';
 import { motion } from 'motion/react';
 import PageHero from '@/components/motion/PageHero';
@@ -14,13 +13,6 @@ const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.12 } }
 export default function ProjectsPage() {
   return (
     <>
-      <Helmet>
-        <title>Our Projects — Kalki Foundations | Real Estate Projects in Chennai</title>
-        <meta name="description" content="Explore Kalki Foundations' real estate projects in Chennai — residential plots, land development and construction projects. Contact us for current availability." />
-        <meta property="og:title" content="Our Projects — Kalki Foundations" />
-        <meta property="og:description" content="Real estate and construction projects by Kalki Foundations in Chennai, Tamil Nadu." />
-        <meta property="og:type" content="website" />
-      </Helmet>
 
       <main>
         {/* Hero */}

@@ -1,4 +1,3 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
 import { Link } from 'react-router';
 import { motion } from 'motion/react';
 import PageHero from '@/components/motion/PageHero';
@@ -14,13 +13,6 @@ const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.12 } }
 export default function ServicesPage() {
   return (
     <>
-      <Helmet>
-        <title>Our Services — Kalki Foundations | Residential Plots, Construction, Land Development Chennai</title>
-        <meta name="description" content="Kalki Foundations offers residential plots, CMDA/DTCP approved plots, residential construction, land development, joint ventures and real estate consultation in Chennai." />
-        <meta property="og:title" content="Our Services — Kalki Foundations" />
-        <meta property="og:description" content="Comprehensive real estate and construction services in Chennai — plots, construction, land development and more." />
-        <meta property="og:type" content="website" />
-      </Helmet>
 
       <main>
         {/* Hero */}

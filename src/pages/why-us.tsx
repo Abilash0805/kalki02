@@ -1,4 +1,3 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
 import { Link } from 'react-router';
 import { motion } from 'motion/react';
 import PageHero from '@/components/motion/PageHero';
@@ -16,13 +15,6 @@ const icons = [<Shield size={32} />, <Heart size={32} />, <Star size={32} />, <C
 export default function WhyUsPage() {
   return (
     <>
-      <Helmet>
-        <title>Why Choose Kalki Foundations | Transparent Real Estate in Chennai</title>
-        <meta name="description" content="Discover why customers choose Kalki Foundations — transparent dealings, quality commitment, reliable service and professional guidance in Chennai real estate." />
-        <meta property="og:title" content="Why Choose Kalki Foundations" />
-        <meta property="og:description" content="Transparent dealings, quality commitment, reliable service and professional guidance in Chennai real estate." />
-        <meta property="og:type" content="website" />
-      </Helmet>
 
       <main>
         {/* Hero */}

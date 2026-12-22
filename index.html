@@ -8,6 +8,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-kf.png?v=2" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kalki Foundations</title>
+    <!-- First visit: keep the page dark until the intro screen is ready (see Preloader.tsx) -->
+    <script>try{if(!sessionStorage.getItem('kf_intro_seen')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('kf-intro')}catch(e){}</script>
+    <style>.kf-intro body{background:#1d1816}.kf-intro #app{visibility:hidden}</style>
   </head>
   <body>
     <div id="app"></div>
