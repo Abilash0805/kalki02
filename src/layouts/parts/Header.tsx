@@ -45,7 +45,7 @@ export default function Header() {
         {/* Logo */}
         <Link to="/" className="flex items-center shrink min-w-0">
           <img
-            src={mediaUrl('logo/horizontal')}
+            src={mediaUrl(scrolled ? 'logo/full-on-light' : 'logo/full-on-dark')}
             alt="Kalki Foundations"
             className="block h-auto max-h-[4.5rem] md:max-h-24 w-auto max-w-[320px] object-contain"
           />

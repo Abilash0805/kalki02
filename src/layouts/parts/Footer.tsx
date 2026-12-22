@@ -10,7 +10,7 @@ export default function Footer() {
         {/* Brand */}
         <div className="lg:col-span-1">
           <img
-            src={mediaUrl('logo/horizontal')}
+            src={mediaUrl('logo/full-on-dark')}
             alt="Kalki Foundations"
             className="block h-auto max-h-24 md:max-h-28 w-auto max-w-[320px] object-contain mb-5" />
           

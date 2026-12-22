@@ -58,7 +58,7 @@ export default function Preloader() {
             exit={{ opacity: 0, scale: 0.92, filter: 'blur(6px)', transition: { duration: 0.45 } }}
           >
             <motion.img
-              src={mediaUrl('logo/horizontal')}
+              src={mediaUrl('logo/full-on-dark')}
               alt=""
               className="max-h-32 md:max-h-40 w-auto"
               initial={{ opacity: 0, y: 30, rotateX: -70, filter: 'blur(8px)' }}

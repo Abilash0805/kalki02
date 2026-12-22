@@ -6,6 +6,8 @@
 export const mediaSlots: Record<string, string> = {
   'logo/favicon': '/images/logo/favicon.png',
   'logo/horizontal': '/images/logo/horizontal.png',
+  'logo/full-on-dark': '/images/logo/full-on-dark.webp',
+  'logo/full-on-light': '/images/logo/full-on-light.webp',
   'pages/about/team': '/images/pages/about/team.jpg',
   'pages/home/hero': '/images/pages/home/hero.jpg',
   'pages/home/project-1': '/images/pages/home/project-1.png',
